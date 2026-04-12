@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-background text-on-background;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Manrope', sans-serif;
+  }
+}
+
+.brand-font {
+    font-family: 'Manrope', sans-serif;
+}
+.linear-polish {
+    background: linear-gradient(15deg, #131b2e 0%, #282f44 100%);
+}
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.hero-gradient {
+    background: linear-gradient(to right, #0c111d 30%, transparent 100%);
+}
+.floating-label {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+.bento-card {
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bento-card:hover {
+    transform: translateY(-8px);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 48;
+}
