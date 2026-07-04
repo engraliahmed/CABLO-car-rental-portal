@@ -1,0 +1,37 @@
+PROPRIETARY AND CONFIDENTIAL COMMERCIAL SOFTWARE LICENSE AGREEMENT
+
+This Software License Agreement (the "Agreement") is entered into as of July 4, 2026, by and between the original Author/Developer (referred to herein as the "Licensor") and the Client (referred to herein as the "Licensee").
+
+1. INTELLECTUAL PROPERTY AND OWNERSHIP RETAINMENT
+-----------------------------------------------
+The Licensor is, and shall remain, the sole and exclusive owner of all right, title, and interest in and to the software code, database structures, algorithms, API architectures, documentation, and user interfaces composing the "Cablo Car Rental System" (the "Software"). This Agreement is a license to use the Software and does NOT constitute a sale, transfer, or assignment of any intellectual property rights, trademarks, patents, or copyright ownership to the Licensee. All rights not explicitly granted to the Licensee under this Agreement are strictly reserved by the Licensor.
+
+2. GRANT OF LIMITED USE LICENSE
+------------------------------
+Subject to the Licensee’s compliance with the terms of this Agreement, Licensor grants the Licensee a limited, non-exclusive, non-transferable, revocable license to:
+  a. Install and run a single production instance of the Software solely for the operation of their own single-brand car rental business.
+  b. Allow internal personnel and registered customers to interact with the Software interface.
+
+3. LICENSE RESTRICTIONS (PROHIBITED USES)
+----------------------------------------
+The Licensee shall NOT:
+  a. Sell, lease, rent, redistribute, sub-license, assign, or compile the source code of the Software to any third party.
+  b. Decompile, disassemble, reverse engineer, or attempt to reconstruct the structural layout of the source code.
+  c. Repackage the Software to sell it as a white-label product, SaaS template, or multi-tenant marketplace to other rental agencies.
+  d. Remove, obscure, or alter any copyright notices, branding tags, or digital watermarks embedded within the code.
+
+4. NO WARRANTY ("AS IS" CLAUSE)
+------------------------------
+THE SOFTWARE IS LICENSED TO THE LICENSEE "AS IS" AND WITH ALL FAULTS AND DEFECTS. TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, THE LICENSOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE LICENSOR PROVIDES NO WARRANTY OR ASSURANCES THAT THE SOFTWARE WILL MEET LICENSEE’S EXPECTATIONS, OPERATE WITHOUT SYSTEM INTERRUPTION, OR BE COMPLETELY ERROR-FREE.
+
+5. LIMITATION OF LIABILITY AND INDEMNITY
+---------------------------------------
+UNDER NO CIRCUMSTANCES SHALL THE LICENSOR BE LIABLE TO THE LICENSEE OR ANY OTHER ENTITY FOR CONSEQUENTIAL, SPECIAL, PUNITIVE, OR INDIRECT DAMAGE (INCLUDING LOSS OF PROFITS, DATA CORRUPTION, THIRD-PARTY DATABASE INTRUSIONS, OR SYSTEM CRASHES) ARISING OUT OF THE USE OF THE SOFTWARE. THE TOTAL LIABILITY OF THE LICENSOR FOR ANY CLAIM SHALL NOT EXCEED THE TOTAL PROJECT FEES RECEIVED BY THE LICENSOR FROM THE LICENSEE.
+
+6. TERMINATION
+--------------
+This License is active unless terminated. The Licensor reserves the right to immediately terminate this license and restrict database/server connection access if the Licensee is found to be in violation of any copyright ownership clauses (such as selling the code or hosting unauthorized copies). Upon termination, Licensee must cease all use of the Software and delete all copies of the source code in their possession.
+
+7. GOVERNING LAW AND SEVERABILITY
+---------------------------------
+This Agreement shall be governed by, and construed in accordance with, the laws of the Licensor's primary operating jurisdiction. If any part of this license is declared invalid or void by a court, the remaining sections of this Agreement shall remain in full force.

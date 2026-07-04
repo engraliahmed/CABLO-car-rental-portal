@@ -1,0 +1,10 @@
+# Explicitly exclude the server secrets environment configuration
+.env
+.env.local
+
+# Server Node modules local directory
+node_modules/
+
+# Logs and Debug files
+*.log
+npm-debug.log*
